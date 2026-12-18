@@ -524,7 +524,7 @@ footer {
   pointer-events: none;
 }
 
-.project-modal {
+.project- {
   width: min(960px, 92vw);
   max-height: 90vh;
   margin: auto;            /* 화면 가운데 */
@@ -565,7 +565,7 @@ footer {
 }
 
 
-.project-modal::backdrop {
+.project-::backdrop {
   background: rgba(0, 0, 0, 0.6);   /* 뒤 배경 어둡게 */
 }
 
@@ -915,10 +915,10 @@ body:has(dialog[open]) {
     font-size: 19px;
   }
 
-  .project-modal {
+  /* .project-modal {
     width: 94vw;
     padding: 40px 20px 28px;
-  }
+  } */
 
   .modal-image {
     height: 200px;
