@@ -49,9 +49,17 @@
         2 Brand made, 브랜드를 만들다.
         </p>
       </div>
-
-      <a href="#about" class="button">동아리 알아보기</a>
     </div>
+    <div class="context-menu">
+      <a class="context-item" href="https://www.naver.com/">열기</a>
+      <a class="context-item" href="https://www.naver.com/">관리자 권한으로 실행</a>
+      <div class="context-divider"></div>
+      <div class="context-item disabled">잘라내기</div>
+      <div class="context-item" onclick="copyText('https://www.naver.com/')">복사</div>
+      <div class="context-item disabled">이름 바꾸기</div>
+      <div class="context-divider"></div>
+      <a class="context-item" href="#about">속성</a>
+</div>
     <div class="curser">
       <div class="under_curser"></div>
       <div class="under_curser2"></div>
@@ -395,6 +403,15 @@
       });
     });
   </script>
+
+  <!-- 복사 -->
+  <script>
+    window.copyText = function(text) {
+      navigator.clipboard.writeText(text)
+      .then(() => alert("복사 완료"))
+      .catch(err => alert("복사 실패:", err));
+    };
+  </script>  
 
 </body>
 </html>
