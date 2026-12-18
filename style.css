@@ -549,8 +549,9 @@ footer {
 /* font */
 .black-han-sans-regular {
   font-family: "Black Han Sans", sans-serif;
-  font-weight: 300;
+  font-weight: 10;
   font-style: normal;
+  
 }
 
 /* line */
@@ -762,10 +763,36 @@ body:has(dialog[open]) {
 
     pointer-events: none;
   }
-  /* .under_curser{
-    position: absolute;
-
-  } */
+.context-menu {
+  position: absolute;
+  top: 80%;
+  right: 10%;
+  display: block;
+  width: 20%;
+  min-width: 170px;
+  padding: 5px;
+  background: rgba(245, 245, 245, 0.96);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 11px;
+  color: #222;
+}
+.context-item {
+  height: 4.2vw;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 4px;
+  cursor: default;
+  user-select: none;
+  gap: 5px;
+  text-decoration: none;
+  color: #222;
+}
 
 
 
