@@ -915,10 +915,10 @@ body:has(dialog[open]) {
     font-size: 19px;
   }
 
-  /* .project-modal {
+  .project-modal {
     width: 94vw;
     padding: 40px 20px 28px;
-  } */
+  }
 
   .modal-image {
     height: 200px;
