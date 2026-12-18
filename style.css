@@ -547,12 +547,12 @@ footer {
 }
 
 /* font */
-.black-han-sans-regular {
-  font-family: "Black Han Sans", sans-serif;
-  font-weight: 10;
+.do-hyeon-regular {
+  font-family: "Do Hyeon", sans-serif;
+  font-weight: 400;
   font-style: normal;
-  
 }
+
 
 /* line */
 .divider {
