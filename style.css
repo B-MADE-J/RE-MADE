@@ -524,10 +524,11 @@ footer {
   pointer-events: none;
 }
 
-.project- {
+.project-modal {
   width: min(960px, 92vw);
   max-height: 90vh;
   margin: auto;            /* 화면 가운데 */
+  padding: 0;              /* 안쪽 여백은 .scroll이 담당 */
   border: none;
   border-radius: 8px;
   overflow-y: hidden;      
@@ -536,7 +537,7 @@ footer {
   
 }        
 .scroll {
-  width: min(960px, 92vw);
+  width: 100%;
   max-height: 90vh;
   margin: auto;            /* 화면 가운데 */
   padding: 50px 60px;
@@ -565,7 +566,7 @@ footer {
 }
 
 
-.project-::backdrop {
+.project-modal::backdrop {
   background: rgba(0, 0, 0, 0.6);   /* 뒤 배경 어둡게 */
 }
 
@@ -917,7 +918,11 @@ body:has(dialog[open]) {
 
   .project-modal {
     width: 94vw;
-    padding: 40px 20px 28px;
+    max-width: 94vw;       /* 브라우저 기본 최대 너비 덮어쓰기 */
+  }
+
+  .scroll {
+    padding: 44px 20px 28px;
   }
 
   .modal-image {
